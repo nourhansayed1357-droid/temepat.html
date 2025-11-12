@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تشكيلة برشلونة 2025–2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: url('img/لوجو برشلونه.jpeg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+/* ناف بار */
+nav {
+  background-color: #a50044; /* لون برشلونة المميز */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+  color: #ffc72c; /* أصفر */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: flex; gap: 25px;
+}
+
+nav ul li a {
+  color: #ffc72c;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+  text-shadow: 0 0 10px white;
+}
+
+/* العنوان */
+h1 {
+  margin-top: 30px;
+  color: #ffc72c;
+  text-shadow: 0 0 20px black;
+  animation: fadeInDown 1s ease;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* الشعار */
+.club-logo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #ffc72c;
+  object-fit: cover;
+  margin: 20px 0;
+  transition: transform 0.4s;
+  animation: zoomIn 1.2s ease;
+}
+
+.club-logo:hover {
+  transform: scale(1.1);
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* الجداول */
+table {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  animation: fadeIn 1.5s ease;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+td:hover {
+  background-color: rgba(255, 199, 44, 0.2);
+  cursor: pointer;
+}
+
+caption {
+  font-size: 1.6em;
+  margin: 10px;
+  color: #ffc72c;
+  text-shadow: 0 0 10px black;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* الرابط */
+.more-info {
+  display: inline-block;
+  margin: 30px 0;
+  color: #ffc72c;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.more-info:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 15px #ffc72c;
+}
+
+/* الفوتر */
+.footer {
+  background-color: #a50044;
+  padding: 15px;
+  font-weight: bold;
+  color: #ffc72c;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🏆 نادي برشلونة</div>
+  <ul>
+    <li><a href="#">الرئيسية</a></li>
+    <li><a href="#">اللاعبين</a></li>
+    <li><a href="https://www.google.com/search?q=barcelona+table" target="_blank">الترتيب الدوري</a></li>
+    <li><a href="#">مباريات</a></li>
+    <li><a href="#">اتصل بنا</a></li>
+  </ul>
+</nav>
+
+<h1>فريق برشلونة 2025–2026 </h1>
+<img src="img/فريق برشلونه.jpeg" alt="لوجو برشلونة" class="club-logo">
+
+<table>
+  <caption>ترتيب الدوري الإسباني</caption>
+  <tr>
+    <td colspan="7">
+      <a href="https://www.google.com/search?q=barcelona+table" target="_blank" class="more-info">🔗 اضغط هنا لعرض الترتيب الكامل</a>
+    </td>
+  </tr>
+  <tr><th>النادي</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>خسر</th><th>الفرق</th><th>النقاط</th></tr>
+  <tr><td>برشلونة</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>7</td></tr>
+  <tr><td>ريال مدريد</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>6</td></tr>
+  <tr><td>أتلتيكو مدريد</td><td>3</td><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+</table>
+
+<table>
+  <caption>حراس المرمى</caption>
+  <tr>
+    <td>مارك أندريه تير شتيجن</td>
+    <td>وجسيك شزني</td>
+    <td>باو كوبارسي</td>
+  </tr>
+</table>
+
+<table>
+  <caption>خط الوسط</caption>
+  <tr>
+    <td>فرينكي دي يونج</td>
+    <td>بيدري</td>
+    <td>غافي</td>
+    <td>فيرمين لوبيز</td>
+    <td>أولمو</td>
+  </tr>
+</table>
+
+<table>
+  <caption>خط الهجوم</caption>
+  <tr>
+    <td>ماركوس راشفورد</td>
+    <td>فيرناندو توريس</td>
+    <td>لامين يامال</td>
+    <td>رافينيا</td>
+    <td>روبرت ليفاندوفسكي</td>
+  </tr>
+</table>
+
+<table>
+  <caption>خط الدفاع</caption>
+  <tr>
+    <td>رونالد أراؤخو</td>
+    <td>إريك جارسيا</td>
+    <td>باو كوبارسي</td>
+    <td>أندرياس كريستنسن</td>
+    <td>جولز كوندي</td>
+    <td>بالدي</td>
+  </tr>
+</table>
+
+<a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9" target="_blank" class="more-info">للمزيد من المعلومات عن برشلونة</a>
+
+<div class="footer">
+  جميع الحقوق محفوظة &copy; نادي برشلونة 2025 ⚽
+</div>
+
+</body>
+</html>

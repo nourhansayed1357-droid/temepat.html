@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تشكيلة الهلال 2025–2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: url('img/لوجو الهلال.jpeg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* تظليل خلفي */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+/* ناف بار */
+nav {
+  background-color: #1e3a8a; /* أزرق الهلال */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+  color: #ffd700; /* أصفر */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+  text-shadow: 0 0 10px white;
+}
+
+/* العنوان */
+h1 {
+  margin-top: 30px;
+  color: #ffd700;
+  text-shadow: 0 0 20px black;
+  animation: fadeInDown 1s ease;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* الشعار */
+.club-logo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #ffd700;
+  object-fit: cover;
+  margin: 20px 0;
+  transition: transform 0.4s;
+  animation: zoomIn 1.2s ease;
+}
+
+.club-logo:hover {
+  transform: scale(1.1);
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* الجداول */
+table {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  animation: fadeIn 1.5s ease;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+td:hover {
+  background-color: rgba(255, 215, 0, 0.2);
+  cursor: pointer;
+}
+
+caption {
+  font-size: 1.6em;
+  margin: 10px;
+  color: #ffd700;
+  text-shadow: 0 0 10px black;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* الرابط */
+.more-info {
+  display: inline-block;
+  margin: 30px 0;
+  color: #ffd700;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.more-info:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 15px #ffd700;
+}
+
+/* الفوتر */
+.footer {
+  background-color: #1e3a8a;
+  padding: 15px;
+  font-weight: bold;
+  color: #ffd700;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<!-- ناف بار -->
+<nav>
+  <div class="logo">🏆 نادي الهلال</div>
+  <ul>
+    <li><a href="#">الرئيسية</a></li>
+    <li><a href="#">اللاعبين</a></li>
+    <li><a href="https://www.google.com/search?q=ترتيب+الدوري+السعودي" target="_blank">الترتيب الدوري</a></li>
+    <li><a href="#">مباريات</a></li>
+    <li><a href="#">اتصل بنا</a></li>
+  </ul>
+</nav>
+
+<h1>فريق الهلال 2025–2026 </h1>
+<img src="img/فريق الهلال السعودي.jpeg" alt="لوجو الهلال" class="club-logo">
+
+<!-- ترتيب الدوري -->
+<table>
+  <caption>ترتيب دوري الهلال السعودي</caption>
+  <tr>
+    <td colspan="7">
+      <a href="https://www.google.com/search?q=ترتيب+الدوري+السعودي" target="_blank" class="more-info">🔗 اضغط هنا لعرض الترتيب الكامل</a>
+    </td>
+  </tr>
+  <tr><th>النادي</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>خسر</th><th>الفرق</th><th>النقاط</th></tr>
+  <tr><td>الهلال</td><td>4</td><td>3</td><td>1</td><td>0</td><td>8</td><td>10</td></tr>
+  <tr><td>النصر</td><td>4</td><td>2</td><td>1</td><td>1</td><td>4</td><td>7</td></tr>
+  <tr><td>الاتحاد</td><td>4</td><td>2</td><td>0</td><td>2</td><td>2</td><td>6</td></tr>
+</table>
+
+<!-- حراسة المرمى -->
+<table>
+  <caption>حراس المرمى</caption>
+  <tr>
+    <td>ياسين بونو</td>
+    <td>عبد الإله الغامدي</td>
+    <td>أحمد أبو راسين</td>
+    <td>محمد الربيعي</td>
+  </tr>
+</table>
+
+<!-- الدفاع -->
+<table>
+  <caption>خط الدفاع</caption>
+  <tr>
+    <td>علي البليهي</td>
+    <td>روبن نيفيز</td>
+    <td>علي لاجامي</td>
+    <td>جواو كانسيلو</td>
+    <td>سيرجي سافيتش</td>
+    <td>ماركوس ليوناردو</td>
+    <td>رينان لودى</td>
+    <td>خاليدو كوليبالي</td>
+    <td>خليفة الدوسري</td>
+    <td>ياسر الشهراني</td>
+  </tr>
+</table>
+
+<!-- الوسط -->
+<table>
+  <caption>خط الوسط</caption>
+  <tr>
+    <td>محمد كنو</td>
+    <td>مصعب الجوير</td>
+    <td>محمد المحيش</td>
+    <td>حسان تمبكتي</td>
+    <td>ناصر الدوسري</td>
+    <td>عبد الله الحمدان</td>
+    <td>عبد الإله المالكي</td>
+    <td>سالم الدوسري</td>
+  </tr>
+</table>
+
+<!-- الهجوم -->
+<table>
+  <caption>خط الهجوم</caption>
+  <tr>
+    <td>خالد الغنام</td>
+    <td>تركي الغميل</td>
+    <td>داروين نونيز</td>
+    <td>عبد الكريم دارسي</td>
+    <td>إليكسندر ميتروفيتش</td>
+    <td>عبد العزيز بن هدهود</td>
+    <td>ياسر الشهراني</td>
+  </tr>
+</table>
+
+<!-- الرابط -->
+<a href="https://alhilal.com/ar" target="_blank" class="more-info">للمزيد من المعلومات عن الهلال</a>
+
+<!-- الفوتر -->
+<div class="footer">
+  جميع الحقوق محفوظة &copy; نادي الهلال 2025 
+</div>
+
+</body>
+</html>

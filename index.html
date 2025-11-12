@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>موقع كورة</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Tahoma;
+      direction: rtl;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+    }
+
+    h1 {
+      background-color: #333;
+      color: white;
+      padding: 20px 0;
+      margin: 0;
+      text-align: center;
+    }
+
+    /* ناف مثل ناف الأفلام */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #111;
+      padding: 10px 20px;
+      color: white;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 5px;
+    }
+
+    nav .links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+      transition: max-height 0.3s;
+    }
+
+    nav .links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav .links li a:hover {
+      color: #ffcc00;
+    }
+
+    nav .icons i {
+      margin-left: 15px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav .icons i:hover {
+      color: #ffcc00;
+    }
+
+    @media (max-width: 768px) {
+      nav .links {
+        flex-direction: column;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+      }
+
+      nav .links.active {
+        max-height: 500px;
+      }
+
+      nav .links li {
+        text-align: center;
+        margin: 10px 0;
+      }
+    }
+
+    /* تصميم الأقسام مع الخلفيات */
+    .league-section {
+      margin: 30px auto;
+      padding: 20px;
+      max-width: 1200px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      color: white;
+    }
+
+    #saudi {
+      background-image: url('img/AA1KaGlw.webp');
+      background-size: cover;
+      background-position: center;
+    }
+
+    #egypt {
+      background-image: url('img/لوجو الدوري المصري.webp');
+      background-size: cover;
+      background-position: center;
+    }
+
+    #english {
+      background-image: url('img/th.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .league-section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .teams {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .teams a img {
+      width: 150px;
+      height: auto;
+      border-radius: 10px;
+      transition: transform 0.3s;
+      border: 2px solid white;
+    }
+
+    .teams a img:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 5px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+    <img src="img/Football game icon.jpeg" alt="logo">
+    موقع نور
+  </div>
+  <ul class="links">
+    <li><a href="الدوري السعودي .html">الدوري السعودي</a></li>
+    <li><a href="الدوري المصري .html">الدوري المصري</a></li>
+    <li><a href="الدوري الانجليزي .html">الدوري الانجليزي</a></li>
+  </ul>
+  <div class="icons">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <i class="fa-regular fa-user"></i>
+    <i class="fa-solid fa-bars" id="menu-toggle"></i>
+  </div>
+</nav>
+
+<!-- الدوري السعودي -->
+<section class="league-section" id="saudi">
+  <h2>الدوري السعودي</h2>
+  <div class="teams">
+    <a href="الهلال.html"><img src="img/لوجو الهلال.jpeg" alt="فريق سعودي 1"></a>
+    <a href="النصر.html"><img src="img/لوجو النصر.jpeg" alt="فريق سعودي 2"></a>
+    <a href="الاتحاد.html"><img src="img/لوجو الاتحاد.png" alt="فريق سعودي 3"></a>
+  </div>
+</section>
+
+<!-- الدوري المصري -->
+<section class="league-section" id="egypt">
+  <h2>الدوري المصري</h2>
+  <div class="teams">
+    <a href="الاهلي .html"><img src="img/لوجو الاهلي.jpeg" alt="فريق مصري 1"></a>
+    <a href="الزمالك.html"><img src="img/لوجو الزمالك.png" alt="فريق مصري 2"></a>
+    <a href="بيرامدس.html"><img src="img/بيرامدس.png" alt="فريق مصري 3"></a>
+  </div>
+</section>
+
+<!-- الدوري الانجليزي -->
+<section class="league-section" id="english">
+  <h2>الدوري الانجليزي</h2>
+  <div class="teams">
+    <a href="برشلونه .html"><img src="img/لوجو برشلونه.jpeg" alt="فريق انجليزي 1"></a>
+    <a href="ريال مدريد.html"><img src="img/لوجو ريال مدريد.jpeg" alt="فريق انجليزي 2"></a>
+    <a href="منشستر ستي.html"><img src="img/لوجو منشستر ستي.jpeg" alt="فريق انجليزي 3"></a>
+   
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <p>© 2025 موقع كورة. كل الحقوق محفوظة.</p>
+    <p>
+      <a href="#saudi">الدوري السعودي</a> |
+      <a href="#egypt">الدوري المصري</a> |
+      <a href="#english">الدوري الانجليزي</a>
+    </p>
+    <p>
+      تواصل معنا:
+      <a href="#">فيسبوك</a> |
+      <a href="#">تويتر</a> |
+      <a href="#">انستجرام</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const links = document.querySelector('nav .links');
+
+  menuToggle.addEventListener('click', () => {
+    links.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

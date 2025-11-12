@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشكيلة الزمالك 2025–2026</title>
+
+  <!-- خط جميل -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: url('img/لوجو الزمالك.png') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* تظليل خلفي */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: -1;
+    }
+
+    /* ناف بار */
+    nav {
+      background-color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 22px;
+      color: #e60000; /* أحمر الزمالك */
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #e60000;
+      text-shadow: 0 0 10px #e60000;
+    }
+
+    /* العنوان */
+    h1 {
+      margin-top: 30px;
+      color: #e60000;
+      text-shadow: 0 0 20px #fff;
+      animation: fadeInDown 1s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* الشعار */
+    .club-logo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #e60000;
+      object-fit: cover;
+      margin: 20px 0;
+      transition: transform 0.4s;
+      animation: zoomIn 1.2s ease;
+    }
+
+    .club-logo:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* الجداول */
+    table {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      overflow: hidden;
+      animation: fadeIn 1.5s ease;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    td:hover {
+      background-color: rgba(230, 0, 0, 0.2);
+    }
+
+    caption {
+      font-size: 1.6em;
+      margin: 10px;
+      color: #e60000;
+      text-shadow: 0 0 10px #fff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* الرابط */
+    .more-info {
+      display: inline-block;
+      margin: 30px 0;
+      color: #e60000;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s;
+    }
+
+    .more-info:hover {
+      transform: scale(1.1);
+      text-shadow: 0 0 15px #e60000;
+    }
+
+    /* الفوتر */
+    .footer {
+      background-color: #fff;
+      padding: 15px;
+      font-weight: bold;
+      color: #e60000;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ناف بار -->
+  <nav>
+    <div class="logo">🏆 نادي الزمالك</div>
+    <ul>
+      <li><a href="#">الرئيسية</a></li>
+      <li><a href="#">اللاعبين</a></li>
+      <li><a href="https://www.google.com/search?q=ترتيب+الدوري+المصري" target="_blank">الترتيب الدوري</a></li>
+      <li><a href="#">مباريات</a></li>
+      <li><a href="#">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <h1>تشكيلة الزمالك 2025–2026</h1>
+  <img src="img/فريق الزمالك.webp" alt="لوجو الزمالك" class="club-logo">
+
+  <!-- ترتيب الدوري -->
+  <table>
+    <caption>ترتيب الدوري المصري</caption>
+    <tr>
+      <td colspan="7">
+        <a href="https://www.google.com/search?q=ترتيب+الدوري+المصري"
+           target="_blank"
+           style="color: #e60000; text-decoration: none; font-weight: bold;">
+           🔗 اضغط هنا لعرض الترتيب الكامل
+        </a>
+      </td>
+    </tr>
+    <tr><th>النادي</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>خسر</th><th>الفرق</th><th>النقاط</th></tr>
+    <tr><td>الأهلي</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>5</td></tr>
+    <tr><td>الزمالك</td><td>4</td><td>2</td><td>2</td><td>0</td><td>5</td><td>8</td></tr>
+    <tr><td>سموحة</td><td>4</td><td>1</td><td>3</td><td>0</td><td>1</td><td>6</td></tr>
+  </table>
+
+  <!-- حراسة المرمى -->
+  <table>
+    <caption>حراس المرمى</caption>
+    <tr>
+      <td>محمد صبحي</td>
+      <td>محمد عواد</td>
+      <td>المهدي سليمان</td>
+      <td>محمود الشناوي</td>
+    </tr>
+  </table>
+
+  <!-- الدفاع -->
+  <table>
+    <caption>خط الدفاع</caption>
+    <tr>
+      <td>حسام عبد الماجد</td>
+      <td>الونش</td>
+      <td>صلاح مصداق</td>
+      <td>أحمد حسام</td>
+      <td>محمد إسماعيل</td>
+      <td>محمود بنتايج</td>
+      <td>أحمد فتوح</td>
+      <td>عمر جابر</td>
+    </tr>
+  </table>
+
+  <!-- الوسط -->
+  <table>
+    <caption>وسط الملعب</caption>
+    <tr>
+      <td>أحمد ربيع</td>
+      <td>محمود جهاد</td>
+      <td>محمد شحاتة</td>
+      <td>عبد الله السعيد</td>
+      <td>سيد فاروق جعفر</td>
+      <td>ناصر ماهر</td>
+      <td>محمد السيد</td>
+      <td>أحمد حمدي</td>
+      <td>نبيل دوود</td>
+    </tr>
+  </table>
+
+  <!-- الهجوم -->
+  <table>
+    <caption>خط الهجوم</caption>
+    <tr>
+      <td>تشيكو بانز</td>
+      <td>آدم كيد</td>
+      <td>أحمد شريف</td>
+      <td>خوان ألفينا</td>
+    </tr>
+  </table>
+
+  <!-- الرابط -->
+  <a href="https://www.zamalektoday.com/" target="_blank" class="more-info">للمزيد من المعلومات عن الزمالك</a>
+
+  <!-- الفوتر -->
+  <div class="footer">
+    جميع الحقوق محفوظة &copy; نادي الزمالك 2025 ⚽
+  </div>
+
+</body>
+</html>
